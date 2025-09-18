@@ -1,0 +1,12 @@
+.card { 
+     border-radius: 10px;
+     background-image: url("assets_user_photo.png");
+     background-size: cover;
+     background-position: center;
+     overflow: hidden;
+}
+.overlay {
+    background-color: rgb(255, 255, 255, 0.85);
+    padding: 20px;
+    
+}

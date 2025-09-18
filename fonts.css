@@ -1,0 +1,124 @@
+/* General Body Styles */
+body {
+  background-color: #0d1117; /* Dark space background */
+  color: #c9d1d9; /* Light text color for contrast */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+/* Header Styles */
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 3em;
+  color: #58a6ff; /* A nice blue color */
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.2em;
+  color: #8b949e; /* Softer text color */
+}
+
+/* Solar System Section - Flexbox for responsive grid */
+.solar-system {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px; /* Space between cards */
+}
+
+/* Planet Card Styles */
+.planet-card {
+  background-color: #161b22; /* Slightly lighter than the body */
+  border: 1px solid #30363d;
+  border-radius: 10px; /* Rounded corners */
+  width: 300px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transition for hover */
+}
+
+/* Hover Effect for Planet Cards */
+.planet-card:hover {
+  transform: translateY(-10px); /* Lifts the card up slightly */
+  box-shadow: 0 8px 16px rgba(88, 166, 255, 0.2); /* Adds a blue glow */
+}
+
+/* Planet Name (h3) Styles */
+.planet-card h3 {
+  font-size: 1.8em;
+  color: #fff;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+/* Planet Image Styles */
+.planet-card img {
+  width: 100%; /* Makes image fill the card width */
+  height: 200px; /* Fixed height for uniformity */
+  object-fit: cover; /* Ensures image covers the area without distortion */
+  border-radius: 8px; /* Slightly rounded corners for the image */
+}
+/* Black Holes Section Styles */
+.black-holes {
+  background-color: #0d1117; /* Same dark background for consistency */
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.black-holes h2 {
+  font-size: 2.8em;
+  color: #c9d1d9; /* Light text for heading */
+  margin-bottom: 30px;
+  text-shadow: 0 0 10px rgba(201, 209, 217, 0.3); /* Subtle glow for heading */
+}
+
+.black-hole-content {
+  display: flex;
+  flex-direction: column; /* Stack image and text on small screens */
+  align-items: center;
+  gap: 30px;
+  max-width: 1000px; /* Limit width for readability */
+  margin: 0 auto; /* Center the content block */
+}
+
+.black-hole-content img {
+  max-width: 100%; /* Make image responsive */
+  width: 600px; /* Max width for the image */
+  height: auto;
+  border-radius: 15px;
+  border: 2px solid #bd93f9; /* A purple border for black holes */
+  box-shadow: 0 0 25px rgba(189, 147, 249, 0.6); /* Purple glow */
+}
+
+.black-hole-content p {
+  font-size: 1.1em;
+  color: #8b949e;
+  text-align: left;
+  line-height: 1.8;
+  padding: 0 20px;
+}
+
+/* Media query for larger screens to place image and text side-by-side */
+@media (min-width: 768px) {
+  .black-hole-content {
+    flex-direction: row; /* Image and text side-by-side */
+    text-align: left;
+  }
+
+  .black-hole-content img {
+    max-width: 45%; /* Adjust image width for side-by-side */
+    width: auto; /* Allow image to size naturally within flex item */
+  }
+
+  .black-hole-content p {
+    flex: 1; /* Allow paragraph to take remaining space */
+  }
+}
